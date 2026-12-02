@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>টার্গেট একাডেমি – জওহর নবোদয় বিদ্যালয় ভর্তি কোচিং</title>
+<style>
+:root{--bg:#f7f8fc;--fg:#1b1f3b;--card:#fff;--mut:#5c6384;--pri:#1d4ed8;--pri2:#e11d48;--acc:#fbbf24;--bd:#e3e6f2;--ok:#15803d;--bad:#b91c1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1226;--fg:#eef0ff;--card:#1a1e3a;--mut:#a3a9cc;--pri:#6f9bff;--bd:#2c3157;--ok:#4ade80;--bad:#f87171}}
+:root[data-theme="dark"]{--bg:#0f1226;--fg:#eef0ff;--card:#1a1e3a;--mut:#a3a9cc;--pri:#6f9bff;--bd:#2c3157;--ok:#4ade80;--bad:#f87171}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(110px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;line-height:1.65}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--bd);z-index:20}
+.bar{max-width:1050px;margin:auto;padding:8px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{font-weight:800;font-size:1.15rem;color:var(--pri2)}.brand small{display:block;font-size:.65rem;color:var(--mut);font-weight:500}
+nav{max-width:1050px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:0 10px 6px}
+nav a{white-space:nowrap;padding:4px 12px;border-radius:99px;color:var(--fg);text-decoration:none;font-size:.9rem}nav a:hover{background:var(--bd)}
+.btn{border:0;background:var(--pri);color:#fff;padding:9px 18px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:transparent;color:var(--pri);border:1.5px solid var(--pri)}.btn.y{background:var(--acc);color:#1b1f3b}.btn.sm{padding:6px 12px;font-size:.85rem}
+section{max-width:1050px;margin:auto;padding:38px 14px}h2{margin:0 0 6px;font-size:1.5rem}.sub{color:var(--mut);margin:0 0 20px}
+.hero{background:linear-gradient(135deg,#1e3a8a,#be123c);color:#fff;max-width:none;padding:44px 16px}
+.hero>div{max-width:1050px;margin:auto}.hero h1{font-size:clamp(1.6rem,6vw,2.7rem);line-height:1.25;margin:8px 0}.hero p{max-width:620px;opacity:.95}
+.tag{background:var(--acc);color:#1b1f3b;padding:3px 12px;border-radius:99px;font-weight:700;font-size:.85rem;display:inline-block}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px}.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:4px 0;color:var(--mut);font-size:.93rem}
+.stat{text-align:center}.stat b{display:block;font-size:1.7rem;color:var(--pri)}
+.tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}.tabs button{border:1.5px solid var(--bd);background:var(--card);color:var(--fg);padding:7px 16px;border-radius:99px;font:inherit;cursor:pointer}.tabs button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+ul{padding-left:20px;margin:6px 0}details{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 16px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--mut)}
+.lock{opacity:.9}.lock .btn{background:var(--mut)}
+input,select,textarea{width:100%;padding:10px;border:1.5px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit;margin:4px 0 10px}
+.ov{position:fixed;inset:0;background:rgba(10,12,30,.6);display:none;align-items:flex-start;justify-content:center;overflow:auto;z-index:50;padding:calc(20px + env(safe-area-inset-top,0px)) 12px 20px}.ov.on{display:flex}
+.box{background:var(--card);border-radius:16px;padding:20px;width:100%;max-width:560px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px;border:1.5px solid var(--bd);background:var(--bg);color:var(--fg);border-radius:10px;font:inherit;cursor:pointer}
+.opt.sel{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 15%,transparent)}.opt.ok{border-color:var(--ok)}.opt.bad{border-color:var(--bad)}
+.pb{height:6px;background:var(--bd);border-radius:9px;margin:8px 0 14px}.pb i{display:block;height:100%;background:var(--pri);border-radius:9px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{border:1px solid var(--bd);padding:6px;text-align:left}
+footer{background:var(--card);border-top:1px solid var(--bd);text-align:center;padding:22px 14px;color:var(--mut)}
+#report{display:none}
+@media print{body>*:not(#report){display:none!important}#report{display:block!important;color:#000;background:#fff;padding:20px;font-size:14px}#report td,#report th{border:1px solid #888}body::before{display:none}}
+</style>
+</head>
+<body>
+<header>
+<div class="bar"><div class="brand">🎯 টার্গেট একাডেমি<small>জওহর নবোদয় বিদ্যালয় ভর্তি কোচিং</small></div>
+<div class="row"><button class="btn sm o" id="th" aria-label="theme">🌓</button><span id="auth"></span></div></div>
+<nav><a href="#home">হোম</a><a href="#classes">ক্লাস অনুযায়ী</a><a href="#tests">মক টেস্ট ও কুইজ</a><a href="#faq">প্রশ্নোত্তর</a><a href="#contact">যোগাযোগ</a></nav>
+</header>
+
+<section class="hero" id="home"><div>
+<span class="tag">#JNVST2027 · ভর্তি চলছে</span>
+<h1>জওহর নবোদয় বিদ্যালয়ে ষষ্ঠ শ্রেণিতে ভর্তির কোচিং–এর একটাই ঠিকানা</h1>
+<p>অনলাইন ও অফলাইনে তৃতীয় থেকে পঞ্চম শ্রেণির ছাত্রছাত্রীদের জন্য নির্দিষ্ট সিলেবাস, MAT ও গণিতে বিশেষ গুরুত্ব এবং নিয়মিত মক টেস্ট।</p>
+<p><a class="btn y" href="https://wa.me/919732508870" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a> <a class="btn o" style="color:#fff;border-color:#fff" href="#tests">মক টেস্ট দেখুন</a></p>
+</div></section>
+
+<section><div class="grid">
+<div class="card stat"><b>৩/সপ্তাহ</b>লাইভ ক্লাস</div><div class="card stat"><b>৩০ বছর</b>প্রশ্নপত্রের সমাধান</div>
+<div class="card stat"><b>১০টি</b>স্পেশাল মডেল টেস্ট</div><div class="card stat"><b>প্রতি সপ্তাহে</b>১টি মক টেস্ট</div></div></section>
+
+<section id="features"><h2>কোর্সের বৈশিষ্ট্য</h2><p class="sub">পড়াশোনার প্রতিটি ধাপে ছাত্রছাত্রীর পাশে</p>
+<div class="grid">
+<div class="card"><h3>📺 লাইভ ক্লাস</h3><p>সপ্তাহে ৩ দিন বিষয় ও অধ্যায়ভিত্তিক লাইভ ক্লাস।</p></div>
+<div class="card"><h3>🎞️ রেকর্ডিং সুবিধা</h3><p>প্রতিটি ক্লাসের রেকর্ডিং — পরীক্ষার আগের দিন পর্যন্ত যতবার খুশি দেখা যাবে।</p></div>
+<div class="card"><h3>📝 উইকলি মক টেস্ট</h3><p>প্রস্তুতির মান যাচাইয়ে প্রতি সপ্তাহে ১টি করে মক টেস্ট।</p></div>
+<div class="card"><h3>📚 বিগত বছরের সমাধান</h3><p>বিগত ৩০ বছরের প্রশ্নপত্রের নিখুঁত সমাধান।</p></div>
+<div class="card"><h3>🏫 অফলাইন মডেল টেস্ট</h3><p>পরীক্ষার আগে ১০টি বিশেষ মডেল প্রশ্নপত্রে অফলাইন টেস্ট।</p></div>
+<div class="card"><h3>📮 বাই-পোস্ট প্রশ্নপত্র</h3><p>যাঁরা সেন্টারে আসতে পারবেন না, তাঁদের কুরিয়ারে প্রশ্নপত্র পাঠানো হবে।</p></div>
+</div></section>
+
+<section id="classes"><h2>ক্লাস অনুযায়ী পরামর্শ</h2><p class="sub">নিজের শ্রেণি বেছে নিন</p>
+<div class="tabs" id="ctabs"></div><div class="card" id="cbody"></div></section>
+
+<section id="tests"><h2>মক টেস্ট ও কুইজ</h2><p class="sub" id="tsub"></p><div class="grid" id="tgrid"></div>
+<div id="hist"></div></section>
+
+<section id="faq"><h2>প্রশ্নোত্তর</h2><p class="sub">সচরাচর জিজ্ঞাসা</p><div id="faqs"></div>
+<div class="card"><h3>নিজের প্রশ্ন পাঠান</h3><input id="qn" placeholder="আপনার নাম"><textarea id="qt" rows="3" placeholder="আপনার প্রশ্ন লিখুন"></textarea><button class="btn" id="qs">WhatsApp-এ পাঠান</button></div></section>
+
+<section id="contact"><h2>যোগাযোগ</h2><div class="card"><p>📍 মালডাঙ্গা স্কুল সন্নিকট, পূর্ব বর্ধমান</p><p>📞 <a href="tel:+919732508870">৯৭৩২৫০৮৮৭০</a></p><p>👨‍🏫 ভুবন দাস</p></div></section>
+<footer>© টার্গেট একাডেমি · ডেমো ওয়েবসাইট</footer>
+
+<div class="ov" id="lov"><div class="box"><div class="row"><h3 id="lt" style="margin:0">লগইন</h3><button class="btn sm o" onclick="cl('lov')">✕</button></div>
+<div id="lf"></div><p id="le" style="color:var(--bad);margin:0"></p></div></div>
+<div class="ov" id="rov"><div class="box" id="rb"></div></div>
+<div id="report"></div>
+
+<script>
+var mem={};
+function ld(k){try{var x=localStorage.getItem(k);if(x)return JSON.parse(x)}catch(e){}return mem[k]||null}
+function sv(k,v){mem[k]=v;try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function $(i){return document.getElementById(i)}
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function cl(i){$(i).classList.remove('on')}
+$('th').onclick=function(){var d=document.documentElement,c=d.getAttribute('data-theme');d.setAttribute('data-theme',c==='dark'?'light':'dark')};
+
+/* ---- Class guide ---- */
+var CL={'৩':{t:'তৃতীয় শ্রেণি',p:['ভিত্তি শক্ত করুন: গুণ, ভাগ, ভগ্নাংশের মূল ধারণা','ছবি ও প্যাটার্ন মেলানো (MAT-এর প্রথম ধাপ)','রোজ ১৫ মিনিট বাংলা পড়া ও শব্দভান্ডার','সপ্তাহে ১টি সহজ কুইজ']},
+'৪':{t:'চতুর্থ শ্রেণি',p:['শতকরা, গড়, সময় ও দূরত্বের সহজ অঙ্ক','সংখ্যাধারা, বেমানান, কোডিং-ডিকোডিং','বাংলা ব্যাকরণ: সমার্থক, বিপরীত শব্দ','প্রতি সপ্তাহে ১টি মক টেস্ট']},
+'৫':{t:'পঞ্চম শ্রেণি (সরাসরি পরীক্ষার বছর)',p:['পূর্ণ সিলেবাস রিভিশন + বিগত ৩০ বছরের প্রশ্ন','MAT: ভেন চিত্র, ঘড়ি, দিকনির্ণয়, ছবি সম্পূর্ণ করা','১০টি মডেল টেস্ট, সময় ধরে অনুশীলন','ভুল খাতা: প্রতিটি ভুল অঙ্ক আলাদা খাতায় তুলে রাখা']}};
+(function(){var tb=$('ctabs');function show(k){var c=CL[k];$('cbody').innerHTML='<h3>'+c.t+'</h3><ul>'+c.p.map(function(x){return'<li>'+x+'</li>'}).join('')+'</ul><p><b>পরামর্শ:</b> রোজ ২ ঘণ্টা পড়া, ৮ ঘণ্টা ঘুম ও খেলাধুলা জরুরি।</p>';[].forEach.call(tb.children,function(b){b.className=b.dataset.k===k?'on':''})}
+Object.keys(CL).forEach(function(k){var b=document.createElement('button');b.dataset.k=k;b.textContent='শ্রেণি '+k;b.onclick=function(){show(k)};tb.appendChild(b)});show('৫')})();
+
+/* ---- FAQ ---- */
+var F=[['কোন শ্রেণির ছাত্রছাত্রীরা ভর্তি হতে পারবে?','তৃতীয় থেকে পঞ্চম শ্রেণিতে পাঠরত ছাত্রছাত্রীদের জন্য অনলাইন ও অফলাইন দুই মাধ্যমেই ভর্তি চলছে।'],['লাইভ ক্লাস মিস করলে কী হবে?','প্রতিটি ক্লাসের রেকর্ডিং থাকে, পরীক্ষার আগের দিন পর্যন্ত যতবার খুশি দেখা যাবে।'],['মক টেস্ট কত দিন অন্তর হয়?','প্রতি সপ্তাহে ১টি করে মক টেস্ট, আর পরীক্ষার আগে ১০টি স্পেশাল মডেল টেস্ট।'],['সেন্টারে আসতে না পারলে পরীক্ষা কীভাবে দেব?','প্রশ্নপত্র বাই-পোস্ট (কুরিয়ার) মাধ্যমে পাঠিয়ে দেওয়া হবে।'],['বিগত বছরের প্রশ্ন কি পাব?','হ্যাঁ, বিগত ৩০ বছরের প্রশ্নপত্রের নিখুঁত সমাধান করানো হয়।'],['ভর্তির ফি ও ছাড় সম্পর্কে কীভাবে জানব?','৯৭৩২৫০৮৮৭০ নম্বরে কল বা WhatsApp করুন।']];
+$('faqs').innerHTML=F.map(function(x){return'<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>'}).join('');
+$('qs').onclick=function(){var t=$('qt').value.trim();if(!t)return;window.open('https://wa.me/919732508870?text='+encodeURIComponent('আমি '+($('qn').value||'')+'। প্রশ্ন: '+t),'_blank')};
+
+/* ---- Question bank ---- */
+var MATH=[['১২ × ৮ = ?',['৯৬','৮৬','১০৬','৮৪'],0],['৪৫০ এর ২০% কত?',['৯০','৮০','১০০','৭০'],0],['৩/৪ + ১/৪ = ?',['১','১/২','৫/৪','২'],0],['৫টি কলমের দাম ৪০ টাকা হলে ৮টির দাম কত?',['৬০','৬৪','৭০','৭২'],1],['১০০ এর মধ্যে ৭ দ্বারা বিভাজ্য বৃহত্তম সংখ্যা?',['৯৮','৯৬','৯৯','৯৪'],0]];
+var MAT=[['২, ৪, ৮, ১৬, ?',['২৪','৩২','৩০','২৮'],1],['A, C, E, G, ?',['H','I','J','K'],1],['বেমানান কোনটি?',['আম','জাম','কলা','টেবিল'],3],['রাম শ্যামের চেয়ে লম্বা, শ্যাম হরির চেয়ে লম্বা। সবচেয়ে ছোট কে?',['রাম','শ্যাম','হরি','বলা যায় না'],2],['৩টার সময় ঘড়ির দুই কাঁটার মধ্যে কোণ কত?',['৬০°','৯০°','১২০°','৪৫°'],1]];
+var LANG=[['‘সূর্য’ এর সমার্থক শব্দ?',['রবি','চাঁদ','তারা','মেঘ'],0],['‘আলো’ এর বিপরীত শব্দ?',['অন্ধকার','রোদ','দীপ','জ্যোতি'],0],['‘ছাত্র’ এর স্ত্রীলিঙ্গ?',['ছাত্রী','শিক্ষিকা','মেয়ে','ছাত্রা'],0],['রবীন্দ্রনাথ ঠাকুর কোন পুরস্কার পান?',['নোবেল','অস্কার','ভারতরত্ন','বুকার'],0],['বাংলা বর্ণমালায় স্বরবর্ণ কয়টি?',['১১','১০','১৪','৯'],0]];
+var TESTS=[{id:'q1',t:'অঙ্ক কুইজ',m:'quiz',d:'৫টি প্রশ্ন · সঙ্গে সঙ্গে উত্তর',qs:MATH},{id:'q2',t:'MAT কুইজ',m:'quiz',d:'৫টি প্রশ্ন · সঙ্গে সঙ্গে উত্তর',qs:MAT},{id:'q3',t:'ভাষা কুইজ',m:'quiz',d:'৫টি প্রশ্ন · সঙ্গে সঙ্গে উত্তর',qs:LANG},{id:'m1',t:'পূর্ণাঙ্গ মক টেস্ট – ১',m:'mock',d:'১৫টি প্রশ্ন · ১০ মিনিট · শেষে ফলাফল ও PDF',qs:MAT.concat(MATH,LANG),time:600}];
+
+/* ---- Auth ---- */
+var ses=ld('s');
+var users=ld('u')||{};if(!users.demo){users.demo={name:'ডেমো ছাত্র',cls:'৫',pw:'1234'};sv('u',users)}
+function paint(){
+ $('auth').innerHTML=ses?'<span style="font-size:.85rem">👤 '+e(users[ses].name)+'</span> <button class="btn sm o" id="lo">লগআউট</button>':'<button class="btn sm" id="li">লগইন</button>';
+ if(ses)$('lo').onclick=function(){ses=null;sv('s',null);paint()};else $('li').onclick=function(){openL('in')};
+ $('tsub').textContent=ses?'স্বাগতম! নিচের যেকোনো টেস্ট দিন।':'শুধু রেজিস্টার্ড ছাত্রছাত্রীরাই টেস্ট দিতে পারবে। ডেমো: ইউজার demo / পাসওয়ার্ড 1234';
+ $('tgrid').innerHTML=TESTS.map(function(x,i){return'<div class="card'+(ses?'':' lock')+'"><h3>'+(ses?'':'🔒 ')+x.t+'</h3><p>'+x.d+'</p><button class="btn sm" onclick="start('+i+')">'+(ses?'শুরু করুন':'লগইন করুন')+'</button></div>'}).join('');
+ var h=ses?(ld('h_'+ses)||[]):[];
+ $('hist').innerHTML=h.length?'<h3 style="margin-top:24px">আমার ফলাফল</h3><div class="card"><table><tr><th>টেস্ট</th><th>স্কোর</th><th>তারিখ</th></tr>'+h.slice().reverse().slice(0,8).map(function(r){return'<tr><td>'+e(r.t)+'</td><td>'+r.s+'/'+r.n+'</td><td>'+e(r.d)+'</td></tr>'}).join('')+'</table></div>':'';
+}
+function openL(m){$('le').textContent='';var r=m==='up';$('lt').textContent=r?'রেজিস্ট্রেশন':'লগইন';
+ $('lf').innerHTML=(r?'<input id="fn" placeholder="ছাত্র/ছাত্রীর নাম"><select id="fc"><option>৩</option><option>৪</option><option selected>৫</option></select>':'')+'<input id="fu" placeholder="ইউজারনেম (যেমন: demo)" autocapitalize="none"><input id="fp" type="password" placeholder="পাসওয়ার্ড"><button class="btn" id="fb" style="width:100%">'+(r?'রেজিস্টার করুন':'লগইন')+'</button><p style="text-align:center;margin:12px 0 0"><a href="#" id="fs">'+(r?'অ্যাকাউন্ট আছে? লগইন':'নতুন? রেজিস্টার করুন')+'</a></p>';
+ $('fs').onclick=function(ev){ev.preventDefault();openL(r?'in':'up')};
+ $('fb').onclick=function(){var u=$('fu').value.trim().toLowerCase(),p=$('fp').value;if(!u||!p){$('le').textContent='সব ঘর পূরণ করুন';return}
+  if(r){if(users[u]){$('le').textContent='এই ইউজারনেম আছে';return}var n=$('fn').value.trim();if(!n){$('le').textContent='নাম লিখুন';return}users[u]={name:n,cls:$('fc').value,pw:p};sv('u',users)}
+  else if(!users[u]||users[u].pw!==p){$('le').textContent='ইউজারনেম বা পাসওয়ার্ড ভুল';return}
+  ses=u;sv('s',u);cl('lov');paint()};
+ $('lov').classList.add('on')}
+
+/* ---- Test engine ---- */
+var cur,tm;
+function start(i){if(!ses){openL('in');return}var t=TESTS[i];cur={t:t,i:0,a:[],left:t.time||0};$('rov').classList.add('on');
+ if(t.m==='mock'){clearInterval(tm);tm=setInterval(function(){cur.left--;var el=$('tm');if(el)el.textContent=Math.floor(cur.left/60)+':'+('0'+cur.left%60).slice(-2);if(cur.left<=0)finish()},1000)}
+ draw()}
+function draw(){var t=cur.t,q=t.qs[cur.i],n=t.qs.length,a=cur.a[cur.i],quiz=t.m==='quiz',done=quiz&&a!==undefined;
+ $('rb').innerHTML='<div class="row"><b>'+t.t+'</b>'+(quiz?'':'<span>⏱ <b id="tm">'+Math.floor(cur.left/60)+':'+('0'+cur.left%60).slice(-2)+'</b></span>')+'<button class="btn sm o" onclick="quit()">বন্ধ</button></div><div class="pb"><i style="width:'+((cur.i+1)/n*100)+'%"></i></div><p>প্রশ্ন '+(cur.i+1)+'/'+n+'</p><h3>'+q[0]+'</h3>'+
+ q[1].map(function(o,k){var c='opt';if(done){if(k===q[2])c+=' ok';else if(k===a)c+=' bad'}else if(k===a)c+=' sel';return'<button class="'+c+'" onclick="pick('+k+')">'+o+'</button>'}).join('')+
+ (done?'<p>'+(a===q[2]?'✅ সঠিক!':'❌ সঠিক উত্তর: '+q[1][q[2]])+'</p>':'')+
+ '<div class="row">'+(!quiz&&cur.i>0?'<button class="btn sm o" onclick="go(-1)">← আগের</button>':'<span></span>')+(cur.i<n-1?'<button class="btn sm" onclick="go(1)">পরের →</button>':'<button class="btn sm y" onclick="finish()">জমা দিন</button>')+'</div>'}
+function pick(k){if(cur.t.m==='quiz'&&cur.a[cur.i]!==undefined)return;cur.a[cur.i]=k;draw()}
+function go(d){cur.i+=d;draw()}
+function quit(){clearInterval(tm);cl('rov')}
+function finish(){clearInterval(tm);var t=cur.t,s=0,rows='';
+ t.qs.forEach(function(q,i){var a=cur.a[i];if(a===q[2])s++;rows+='<tr><td>'+(i+1)+'. '+q[0]+'</td><td>'+(a===undefined?'—':q[1][a])+'</td><td>'+q[1][q[2]]+'</td></tr>'});
+ var n=t.qs.length,d=new Date().toLocaleDateString('bn-IN'),h=ld('h_'+ses)||[];h.push({t:t.t,s:s,n:n,d:d});sv('h_'+ses,h);paint();
+ var u=users[ses];
+ $('report').innerHTML='<h1>🎯 টার্গেট একাডেমি</h1><p>নাম: <b>'+e(u.name)+'</b> · শ্রেণি: '+e(u.cls)+' · তারিখ: '+d+'</p><h2>'+t.t+' — স্কোর: '+s+'/'+n+'</h2><table><tr><th>প্রশ্ন</th><th>আপনার উত্তর</th><th>সঠিক উত্তর</th></tr>'+rows+'</table><p>যোগাযোগ: ৯৭৩২৫০৮৮৭০</p>';
+ $('rb').innerHTML='<h2 style="text-align:center">'+(s/n>=.6?'🎉 চমৎকার!':'💪 আরও অনুশীলন করুন')+'</h2><div class="stat card"><b>'+s+' / '+n+'</b>আপনার স্কোর</div><p style="text-align:center">'+(s/n>=.8?'দারুণ প্রস্তুতি!':s/n>=.5?'ভালো, ভুলগুলো আবার দেখে নিন।':'প্রথম থেকে অধ্যায়গুলো রিভিশন দিন।')+'</p><div class="row"><button class="btn" onclick="window.print()">📄 PDF সংরক্ষণ</button><button class="btn o" onclick="cl(\'rov\')">বন্ধ করুন</button></div><p style="color:var(--mut);font-size:.8rem">প্রিন্ট উইন্ডোতে “Save as PDF” বেছে নিন।</p>'}
+paint();
+</script>
+</body>
+</html>
